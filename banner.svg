@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Mathis Lara, Computer Science student at McGill University">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2b2b"/>
+      <stop offset="1" stop-color="#14524c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M720 226 L790 204 L860 212 L930 160 L1000 172 L1070 104 L1140 62" stroke="#f2b84b" stroke-width="5"/>
+    <path d="M720 238 L790 226 L860 222 L930 196 L1000 190 L1070 158 L1140 136" stroke="#7fd1c1" stroke-width="3" opacity=".55"/>
+  </g>
+  <g fill="#f2b84b">
+    <circle cx="790" cy="204" r="7"/><circle cx="860" cy="212" r="7"/><circle cx="930" cy="160" r="7"/>
+    <circle cx="1000" cy="172" r="7"/><circle cx="1070" cy="104" r="7"/><circle cx="1140" cy="62" r="9"/>
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="138" font-size="68" font-weight="700" fill="#ffffff">Mathis Lara</text>
+    <text x="66" y="188" font-size="27" fill="#c9e6df">Computer Science student at McGill University</text>
+  </g>
+</svg>
